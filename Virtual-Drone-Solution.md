@@ -30,5 +30,5 @@ user@workstation:~$ cd ~/workshop/
 ## Dronekit
 
 ```sh
-user@workstation:~/workshop$ docker run user/task-id tcp:172.17.0.1:5762 1
+user@workstation:~/workshop$ docker run user/task-id tcp:138.197.220.104:5763 1
 ```
