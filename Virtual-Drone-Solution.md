@@ -11,7 +11,7 @@ user@workstation:~$ cd ~/workshop/
 ## PX4
 
 ```sh
-user@workstation:~/workshop$ docker run -it -p 5762:5762 --name quintanaroo-vehicle user/core-copter 2 20.6679137 -103.4630988 10 5764 14570
+user@workstation:~/workshop$ docker run -it -p 5762:5762 -p 5763:5763 --name quintanaroo-vehicle user/core-copter 2 20.6679137 -103.4630988 10 5764 14570
 ```
 
 # Ground Control Station
