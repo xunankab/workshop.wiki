@@ -19,7 +19,7 @@ user@workstation:~/workshop$ docker run -it -p 5762:5762 --name colima-vehicle u
 ## QGroundControl
 
 1. [Download and install](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html)
-2. Connect using Drone IP Address: 138.197.220.104:6762
+2. Connect using Drone IP Address: 138.197.220.104:5762
 
 # Developer API
 
@@ -30,5 +30,5 @@ user@workstation:~$ cd ~/workshop/
 ## Dronekit
 
 ```sh
-user@clustertic:~/workshop$ docker run user/task-id tcp:138.197.220.104:6762 1
+user@clustertic:~/workshop$ docker run user/task-id tcp:138.197.220.104:5762 1
 ```
