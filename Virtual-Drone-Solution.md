@@ -1,3 +1,9 @@
+# Ground Control Station
+
+## QGroundControl
+
+1. (Download and install](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html)
+
 # Developer API
 
 ## Dronekit
