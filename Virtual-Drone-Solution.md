@@ -11,7 +11,7 @@ user@workstation:~$ cd ~/workshop/
 ## PX4
 
 ```sh
-user@clustertic:~/workshop$ bash vehicle.sh -i powerup -s 172.17.0.1 -n quintanaroo -m 2 -g 15552
+user@workstation:~/workshop$ docker run -it --name colima-vehicle user/core-copter 2 19.239842 -103.721739 10 5764 15764
 ```
 
 # Ground Control Station
