@@ -2,7 +2,8 @@
 
 ## QGroundControl
 
-1. (Download and install](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html)
+1. [Download and install](https://docs.qgroundcontrol.com/en/getting_started/download_and_install.html)
+2. Connect using Drone IP Address: 138.197.220.104:6762
 
 # Developer API
 
