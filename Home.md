@@ -1,7 +1,5 @@
 Welcome to the XunanKab Workshop Wiki!
 
-- QGroundControl: 138.197.220.104:6762
-
 ToDo
 
 - Fix the allocation of ports in Vehicle
