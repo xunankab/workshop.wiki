@@ -1,7 +1,7 @@
 Welcome to the XunanKab Workshop Wiki!
 
 ```sh
-user@workstation:~$ 
+user@workstation:~$ cd ~/
 ```
 
 ```sh
