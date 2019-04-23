@@ -11,7 +11,7 @@ user@workstation:~$ cd ~/workshop/
 ## PX4
 
 ```sh
-user@workstation:~/workshop$ docker run -it -p 5762:5762 --name colima-vehicle user/core-copter 1 19.239842 -103.721739 10 5764 15764
+user@workstation:~/workshop$ docker run -it -p 5762:5762 --name quintanaroo-vehicle user/core-copter 2 20.6679137 -103.4630988 10 5764 14570
 ```
 
 # Ground Control Station
@@ -30,5 +30,5 @@ user@workstation:~$ cd ~/workshop/
 ## Dronekit
 
 ```sh
-user@clustertic:~/workshop$ docker run user/task-id tcp:138.197.220.104:5762 1
+user@workstation:~/workshop$ docker run user/task-id tcp:172.17.0.1:5762 1
 ```
