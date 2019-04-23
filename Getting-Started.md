@@ -46,3 +46,13 @@ user@workstation:~$ cd ~/workshop/task/id
 ```sh
 user@workstation:~/workshop/task/id$ docker build -t user/task-id -f Dockerfile.id .
 ```
+
+## Task Attributes
+
+```sh
+user@workstation:~$ cd ~/workshop/task/attributes
+```
+
+```sh
+user@workstation:~/workshop/task/attributes$ docker build -t user/task-attributes -f Dockerfile.attributes .
+```
