@@ -56,3 +56,13 @@ user@workstation:~$ cd ~/workshop/task/attributes
 ```sh
 user@workstation:~/workshop/task/attributes$ docker build -t user/task-attributes -f Dockerfile.attributes .
 ```
+
+## Task Take Off
+
+```sh
+user@workstation:~$ cd ~/workshop/task/takeoff
+```
+
+```sh
+user@workstation:~/workshop/task/takeoff$ docker build -t user/task-takeoff -f Dockerfile.takeoff .
+```
