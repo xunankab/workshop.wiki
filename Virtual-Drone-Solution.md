@@ -34,3 +34,13 @@ user@workstation:~$ cd ~/workshop/
 ```sh
 user@workstation:~/workshop$ docker run user/task-id tcp:138.197.220.104:5763 1
 ```
+
+# Development
+
+```sh
+user@clustertic:~/workshop/task-balam/attributes$ docker build -t balam/task-attributes -f Dockerfile.attributes .
+```
+
+```
+user@clustertic:~/workshop/task-balam/attributes$ docker run balam/task-attributes tcp:172.17.0.1 5700 1
+```
