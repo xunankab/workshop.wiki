@@ -4,7 +4,7 @@
 user@workstation:~$ cd ~/workshop/
 ```
 
-# Flight Code: Arudpilot
+# Flight Code: Ardupilot
 
 > This is the flight computer
 
