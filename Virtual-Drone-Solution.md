@@ -12,8 +12,9 @@ user@workstation:~$ cd ~/workshop/
 
 ```sh
 user@workstation:~/workshop$ docker run -it -p 5762:5762 -p 5763:5763 --name quintanaroo-vehicle user/core-copter 2 19.239842 -103.721739 10 5764 14570
-user@workstation:~/workshop$ docker run user/task-attributes tcp:172.17.0.1 5763 1
-user@workstation:~/workshop$ docker run user/task-takeoff tcp:172.17.0.1 5763 1 10
+user@workstation:~/workshop$ docker run user/task-attributes tcp:172.17.0.1 5701 1
+user@workstation:~/workshop$ docker run user/task-takeoff tcp:172.17.0.1 5701 1 10
+user@workstation:~/workshop$ docker run user/task-square tcp:172.17.0.1 5701 1 19.249749 -103.712630 5
 ```
 
 # Ground Control Station
