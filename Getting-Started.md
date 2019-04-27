@@ -9,7 +9,7 @@ user@workstation:~$ git clone https://github.com/xunankab/workshop.git
 ```
 
 ```sh
-user@workstation:~$ cd ~/workshop/core/copter
+user@workstation:~$ cd ~/workshop
 ```
 
 ## Copter
