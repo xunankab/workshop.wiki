@@ -15,35 +15,59 @@ user@workstation:~$ cd ~/workshop
 ## Copter
 
 ```sh
-user@workstation:~/workshop$ docker build -t user/core-copter -f core/copter/Dockerfile.copter .
+user@workstation:~$ cd ~/workshop/core/copter/
+```
+
+```sh
+user@workstation:~/workshop/core/copter$ docker build -t user/core-copter -f Dockerfile.copter .
 ```
 
 ## Dronekit
 
 ```sh
-user@workstation:~/workshop$ docker build -t user/core-dronekit -f core/copter/Dockerfile.dronekit .
+user@workstation:~$ cd ~/workshop/core/dronekit/
+```
+
+```sh
+user@workstation:~/workshop/core/dronekit$ docker build -t user/core-dronekit -f Dockerfile.dronekit .
 ```
 
 ## Task Id
 
 ```sh
-user@workstation:~/workshop$ docker build -t user/task-id -f task/id/Dockerfile.id .
+user@workstation:~$ cd ~/workshop/task/id/
+```
+
+```sh
+user@workstation:~/workshop/task/id$ docker build -t user/task-id -f Dockerfile.id .
 ```
 
 ## Task Attributes
 
 ```sh
-user@workstation:~/workshop$ docker build -t user/task-attributes -f task/attributes/Dockerfile.attributes .
+user@workstation:~$ cd ~/workshop/task/attributes/
+```
+
+```sh
+user@workstation:~/workshop/task/attributes$ docker build -t user/task-attributes -f Dockerfile.attributes .
 ```
 
 ## Task Take Off
 
 ```sh
-user@workstation:~/workshop$ docker build -t user/task-takeoff -f task/takeoff/Dockerfile.takeoff .
+user@workstation:~$ cd ~/workshop/task/takeoff/
+```
+
+```sh
+user@workstation:~/workshop/task/takeoff$ docker build -t user/task-takeoff -f Dockerfile.takeoff .
 ```
 
 ## Task Go To
 
 ```sh
-user@workstation:~/workshop$ docker build -t user/task-goto -f task/goto/Dockerfile.takeoff .
+user@workstation:~$ cd ~/workshop/task/goto/
+```
+
+```sh
+user@workstation:~/workshop/task/goto$ docker build -t user/task-goto -f Dockerfile.takeoff .
 ```
