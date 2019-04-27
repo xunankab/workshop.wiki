@@ -14,27 +14,17 @@ user@workstation:~$ cd ~/workshop/core/copter
 
 ## Copter
 
-- ~/bitol/SoftwareDevelopmentEnvironment/Docker/Core/Copter
-- ~/workshop/core/copter
-
 ```sh
 user@workstation:~/workshop$ docker build -t user/core-copter -f core/copter/Dockerfile.copter .
 ```
 
 ## Dronekit
 
-- ~/bitol/SoftwareDevelopmentEnvironment/Docker/Core/DroneKit
-- ~/workshop/core/dronekit
-
-
 ```sh
 user@workstation:~/workshop$ docker build -t user/core-dronekit -f core/copter/Dockerfile.dronekit .
 ```
 
 ## Task Id
-
-- ~/bitol/SoftwareDevelopmentEnvironment/Docker/Tasks/Id
-- ~/workshop/task/id
 
 ```sh
 user@workstation:~/workshop$ docker build -t user/task-id -f task/id/Dockerfile.id .
