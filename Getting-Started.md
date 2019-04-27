@@ -69,5 +69,5 @@ user@workstation:~$ cd ~/workshop/task/goto/
 ```
 
 ```sh
-user@workstation:~/workshop/task/goto$ docker build -t user/task-goto -f Dockerfile.takeoff .
+user@workstation:~/workshop/task/goto$ docker build -t user/task-goto -f Dockerfile.goto .
 ```
