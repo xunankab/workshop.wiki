@@ -8,17 +8,17 @@ user@workstation:~$ cd ~/
 user@workstation:~$ git clone https://github.com/xunankab/workshop.git
 ```
 
+```sh
+user@workstation:~$ cd ~/workshop/core/copter
+```
+
 ## Copter
 
 - ~/bitol/SoftwareDevelopmentEnvironment/Docker/Core/Copter
 - ~/workshop/core/copter
 
 ```sh
-user@workstation:~$ cd ~/workshop/core/copter
-```
-
-```sh
-user@workstation:~/workshop/core/copter$ docker build -t user/core-copter -f Dockerfile.copter .
+user@workstation:~/workshop$ docker build -t user/core-copter -f core/copter/Dockerfile.copter .
 ```
 
 ## Dronekit
@@ -26,12 +26,9 @@ user@workstation:~/workshop/core/copter$ docker build -t user/core-copter -f Doc
 - ~/bitol/SoftwareDevelopmentEnvironment/Docker/Core/DroneKit
 - ~/workshop/core/dronekit
 
-```sh
-user@workstation:~$ cd ~/workshop/core/dronekit
-```
 
 ```sh
-user@workstation:~/workshop/core/copter$ docker build -t user/core-dronekit -f Dockerfile.dronekit .
+user@workstation:~/workshop$ docker build -t user/core-dronekit -f core/copter/Dockerfile.dronekit .
 ```
 
 ## Task Id
@@ -40,29 +37,23 @@ user@workstation:~/workshop/core/copter$ docker build -t user/core-dronekit -f D
 - ~/workshop/task/id
 
 ```sh
-user@workstation:~$ cd ~/workshop/task/id
-```
-
-```sh
-user@workstation:~/workshop/task/id$ docker build -t user/task-id -f Dockerfile.id .
+user@workstation:~/workshop$ docker build -t user/task-id -f task/id/Dockerfile.id .
 ```
 
 ## Task Attributes
 
 ```sh
-user@workstation:~$ cd ~/workshop/task/attributes
-```
-
-```sh
-user@workstation:~/workshop/task/attributes$ docker build -t user/task-attributes -f Dockerfile.attributes .
+user@workstation:~/workshop$ docker build -t user/task-attributes -f task/attributes/Dockerfile.attributes .
 ```
 
 ## Task Take Off
 
 ```sh
-user@workstation:~$ cd ~/workshop/task/takeoff
+user@workstation:~/workshop$ docker build -t user/task-takeoff -f task/takeoff/Dockerfile.takeoff .
 ```
 
+## Task Go To
+
 ```sh
-user@workstation:~/workshop/task/takeoff$ docker build -t user/task-takeoff -f Dockerfile.takeoff .
+user@workstation:~/workshop$ docker build -t user/task-goto -f task/goto/Dockerfile.takeoff .
 ```
